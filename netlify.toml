@@ -1,0 +1,8 @@
+[build]
+  command = "echo 'Building...' && touch ./index.html"
+  publish = "*
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
